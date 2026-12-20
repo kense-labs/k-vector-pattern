@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 二维重复图案坐标映射器，支持 Repeat/Reflect/Clamp 三种平铺策略并正确处理负坐标模映射。",
+  "domain": "瓦片尺寸(0/8)、平铺模式(0..3)与负/正世界坐标共 24 组验证。",
+  "mutant": [
+    "    if req.mode < 0 || req.mode > 2 {",
+    "    if req.mode < 0 || req.mode > 3 {"
+  ]
+}
