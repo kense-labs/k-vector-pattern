@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_pattern_core;
 
 import std;
 

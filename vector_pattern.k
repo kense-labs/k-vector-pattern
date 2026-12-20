@@ -1,7 +1,7 @@
 namespace vector_pattern;
 
 import std;
-import .internal.core;
+import .internal.vector_pattern_core;
 
 struct PatternSpec {
     tile_w: i64 = 8,
@@ -35,7 +35,7 @@ fn tile_pattern(req: PatternSpec&) -> PatternCoord {
     return PatternCoord {
         ok: true,
         rc: 0,
-        u:  core::wrap_coord(req.x, req.tile_w, req.mode),
-        v:  core::wrap_coord(req.y, req.tile_h, req.mode),
+        u:  vector_pattern_core::wrap_coord(req.x, req.tile_w, req.mode),
+        v:  vector_pattern_core::wrap_coord(req.y, req.tile_h, req.mode),
     };
 }
