@@ -1,6 +1,6 @@
 # k-vector-pattern
 
-K1448 · 重复图案 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1448 · 重复图案 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 二维重复图案坐标映射器，支持 Repeat/Reflect/Clamp 三种平铺策略并正确处理负坐标模映射。
 
@@ -11,7 +11,7 @@ K1448 · 重复图案 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_pattern;`：
 
 ```sh
-k add kense-labs/k-vector-pattern --version "^0.1.0"
+k add kense-labs/k-vector-pattern --version "^0.1.1"
 k lock
 k audit
 ```
