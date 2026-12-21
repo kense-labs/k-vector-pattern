@@ -2,7 +2,7 @@ namespace vector_pattern_core;
 
 import std;
 
-fn wrap_coord(v: i64, span: i64, mode: i64) -> i64 {
+inline fn wrap_coord(v: i64, span: i64, mode: i64) -> i64 {
     if mode == 2 {
         if v < 0 { return 0; }
         if v >= span { return span - 1; }

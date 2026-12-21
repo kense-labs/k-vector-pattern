@@ -18,14 +18,14 @@ struct PatternCoord {
     v:  i64  = 0,
 }
 
-fn pattern_diagnostic(rc: i64) -> const u8[:] {
+inline fn pattern_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_tile_dimensions"; }
     if rc == 2 { return "invalid_wrap_mode"; }
     return "unknown_error";
 }
 
-fn tile_pattern(req: PatternSpec&) -> PatternCoord {
+inline fn tile_pattern(req: PatternSpec&) -> PatternCoord {
     if req.tile_w <= 0 || req.tile_h <= 0 {
         return PatternCoord { ok: false, rc: 1, .. };
     }
